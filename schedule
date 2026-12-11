@@ -1,3 +1,54 @@
+<h2>weekly schedule (fall 2026)</h2>
+
+<table border=1 cellpadding="5">
+  <tr>
+    <td align=center></td>
+    <td align=center>monday</td>
+    <td align=center>wednesday</td>
+    <td align=center>friday</td>
+  </tr>
+  <tr>
+    <td align=center>9:30-10:45</td>
+    <td align=center><a href="228.html">math 228</a></td>
+    <td align=center><a href="228.html">math 228</a></td>
+    <td align=center>ellie</td>
+  </tr>
+  <tr>
+    <td align=center>11-12</td>
+    <td align=center><a href="335.html">math 335</a></td>
+    <td align=center><a href="335.html">math 335</a></td>
+    <td align=center><a href="335.html">math 335</a></td>
+  </tr>
+  <tr>
+    <td align=center>12-1</td>
+    <td rowspan=2 align=center></td>
+    <td align=center></td>
+    <td align=center>office hour</td>
+  </tr>
+  <tr>
+    <td align=center>1-2</td>
+    <td align=center>office hour</td>
+    <td align=center></td>
+  </tr>
+  <tr>
+    <td align=center>2-3</td>
+    <td align=center><a href="725.html">math 725</a></td>
+    <td align=center><a href="725.html">math 725</a></td>
+    <td align=center><a href="725.html">math 725</a></td>
+  </tr>
+  <tr>
+    <td align=center>3-4</td>
+    <td align=center>office hour</td>
+    <td align=center></td>
+    <td rowspan=2 align=center></td>
+  </tr>
+  <tr>       
+    <td align=center>4-5</td>
+    <td align=center></td>
+    <td align=center style="vertical-align:middle"><a href="https://sites.google.com/view/sfsuagc">seminar</a></td>
+  </tr>
+</table>
+
 <h2>weekly schedule (spring 2026)</h2>
 
 <table border=1 cellpadding="5">
